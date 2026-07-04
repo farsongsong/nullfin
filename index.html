@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>프로젝트 진행 현황판</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="eyebrow">Project Tracker</div>
+  <h1>학생 프로젝트 진행 현황</h1>
+  <div class="desc">이름 · 진로 · 사용 언어 · 팀 · 한 것 · 결과물을 한눈에 확인하고, 카드 내용을 복사할 수 있어요.</div>
+  <div class="toolbar">
+    <input type="text" id="search" placeholder="이름, 학번, 진로, 언어로 검색">
+    <button class="chip active" data-team="전체">전체</button>
+    <button class="chip" data-team="게임 개발">게임 개발</button>
+    <button class="chip" data-team="사이트 개발">사이트 개발</button>
+    <button class="btn-copy-all" id="copyAll">전체 복사</button>
+  </div>
+</header>
+
+<main>
+  <div class="grid" id="grid"></div>
+  <div class="empty-state" id="emptyState" style="display:none;">검색 결과가 없어요.</div>
+
+  <div class="log-section">
+    <h2>동아리 활동 날짜</h2>
+    <div class="desc" style="margin-bottom:14px;">날짜를 클릭하면 그날 한 것을 볼 수 있어요.</div>
+    <div class="schedule-list" id="scheduleList"></div>
+    <div class="schedule-detail" id="scheduleDetail" style="display:none;"></div>
+  </div>
+</main>
+
+<div class="toast" id="toast"></div>
+
+<div class="lightbox" id="lightbox">
+  <div class="lightbox-caption" id="lightboxCaption"></div>
+  <img id="lightboxImg" src="" alt="">
+  <button class="lightbox-close" type="button" aria-label="닫기">✕</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
