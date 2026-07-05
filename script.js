@@ -1,5 +1,5 @@
 // ── 결과물(result) 넣는 법 ──────────────────────────────────────────
-// 사이트 링크일 때:  result: { type:"link",  value:"https://snake-game-bay-seven.vercel.app/" }
+// 사이트 링크일 때:  result: { type:"link",  value:"https://drive.google.com/file/d/1nCMNFzFnWEzuMTH3cu1s1WBh4CmbXZYv/view?usp=drivesdk" }
 // 사진일 때:        result: { type:"image", value:"https://example.com/photo.jpg" }
 //                   (사진은 인터넷에 올라가 있는 이미지 주소를 넣어야 해요.
 //                    내 컴퓨터 사진을 쓰려면 imgbb.com 같은 곳에 올리고 그 주소를 넣으면 돼요)
@@ -10,7 +10,7 @@ const students = [
   {id:"30216", name:"박석민", career:"컴퓨터공학", lang:"", team:"게임 개발", work:"html로 슈팅 게임 제작", result: { type:"link",  value:"https://sldpal.vercel.app/" }},
   {id:"30226", name:"이소연", career:"기계공학", lang:"C", team:"사이트 개발", work:"프론트엔드 개발", result: { type:"link",  value:"https://debate-dqy7.onrender.com/" }},
   {id:"30332", name:"주세훈", career:"게임 소프트웨어 학과", lang:"C, C++, C#, Python", team:"게임 개발", work:"스네이크 게임 개발 (html 이용)", result: { type:"link",  value:"https://snake-game-bay-seven.vercel.app/" }},
-  {id:"30405", name:"김서후", career:"게임 소프트웨어 학과", lang:"C, C++, C#", team:"게임 개발", work:"유니티 써서 게임 제작 및 동아리 부원들한테 깃의 기초에 대해 알려줌.", result: result: { type:"link",  value:"https://drive.google.com/file/d/1LzpePWwSDtyAL3SlR6l2FPg3an2-NnEF/view?usp=sharing" }},
+  {id:"30405", name:"김서후", career:"게임 소프트웨어 학과", lang:"C, C++, C#", team:"게임 개발", work:"유니티 써서 게임 제작 및 동아리 부원들한테 깃의 기초에 대해 알려줌.", result: { type:"link",  value:"https://drive.google.com/file/d/1LzpePWwSDtyAL3SlR6l2FPg3an2-NnEF/view?usp=sharing" }},
   {id:"30510", name:"박수환", career:"컴퓨터 공학과", lang:"", team:"사이트 개발", work:"infra 외부 연동", result: { type:"link",  value:"https://debate-dqy7.onrender.com/" }},
   {id:"30515", name:"양준서", career:"", lang:"", team:"게임 개발", work:"열심히 수업에 참여함", result: null},
   {id:"30619", name:"오승민", career:"전기공학", lang:"C++", team:"게임 개발", work:"", result: null},
@@ -21,11 +21,11 @@ const students = [
   {id:"30915", name:"양시우", career:"기계공학", lang:"C++", team:"사이트 개발", work:"제출예정", result: null},
   {id:"31009", name:"김태우", career:"컴퓨터공학과 또는 AI소프트웨어 공학과", lang:"C++", team:"게임 개발", work:"짝맞추기 게임 제작 및 배포)", result: { type:"link",  value:"https://rlaxodn.vercel.app/" }},
   {id:"31118", name:"석동규", career:"미술 계열 게임 학과·학부", lang:"C++", team:"게임 개발", work:"프로그래밍 진행 중", result: null},
-  {id:"31205", name:"김산", career:"컴퓨터 공학", lang:"C, Python", team:"게임 개발", work:"유니티 게임 개발 예정", result: null},
-  {id:"31207", name:"김주헌", career:"컴퓨터 / 인공지능", lang:"C, Python", team:"게임 개발", work:"", result: null},
+  {id:"31205", name:"김산", career:"컴퓨터 공학", lang:"C, Python", team:"게임 개발", work:"유니티 게임 개발(Zip파일 다운->압축해제->ARTD.exe 실행\n(알 수 없는 게시자~~ 뜨는 경우) 추가정보->실행)", result: { type:"link",  value:"https://drive.google.com/file/d/1nCMNFzFnWEzuMTH3cu1s1WBh4CmbXZYv/view?usp=drivesdk" }},
+  {id:"31207", name:"김주헌", career:"컴퓨터 / 인공지능", lang:"C, Python", team:"게임 개발", work:"산과 공동개발", result: { type:"link",  value:"https://drive.google.com/file/d/1nCMNFzFnWEzuMTH3cu1s1WBh4CmbXZYv/view?usp=drivesdk" }},
   {id:"31230", name:"최우준", career:"인공지능 및 머신러닝 분야", lang:"C, Python", team:"사이트 개발", work:"MVC 구조 설계", result: { type:"link",  value:"https://debate-dqy7.onrender.com/" }},
   {id:"31303", name:"권송현", career:"컴퓨터 공학 / 소프트웨어 공학", lang:"C, Python, Java, JS, HTML5", team:"사이트 개발", work:"사이트 개발, 사이트 전체에 틀 잡고 전체적으로 총괄함, 그후 배포", result: { type:"link",  value:"https://debate-dqy7.onrender.com/" }},
-  {id:"31306", name:"김민준", career:"컴퓨터 공학", lang:"Python", team:"게임 개발", work:"", result: null}
+  {id:"31306", name:"김민준", career:"컴퓨터 공학", lang:"Python", team:"게임 개발", work:"", result: { type:"link",  value:"https://alswns.vercel.app/" }}
 ];
 
 const clubDates = [
