@@ -1,5 +1,5 @@
 // ── 결과물(result) 넣는 법 ──────────────────────────────────────────
-// 사이트 링크일 때:  result: { type:"link",  value:"https://tjrehdrb.vercel.app/" }
+// 사이트 링크일 때:  result: { type:"link",  value:"https://qkrwlgh.vercel.app/" }
 // 사진일 때:        result: { type:"image", value:"https://example.com/photo.jpg" }
 //                   (사진은 인터넷에 올라가 있는 이미지 주소를 넣어야 해요.
 //                    내 컴퓨터 사진을 쓰려면 imgbb.com 같은 곳에 올리고 그 주소를 넣으면 돼요)
@@ -17,7 +17,7 @@ const students = [
   {id:"30622", name:"이기영", career:"마케팅", lang:"", team:"사이트 개발", work:"프론트 엔드 구성(어떻게 디자인해 접속을 유도할 것인가)", result: { type:"link",  value:"https://debate-dqy7.onrender.com/" }},
   {id:"30706", name:"김민주", career:"방송미디어학과", lang:"C", team:"사이트 개발", work:"UI/UX 디자인 및 아이디어", result: { type:"link",  value:"https://debate-dqy7.onrender.com/" }},
   {id:"30715", name:"박민우", career:"데이터 분석가", lang:"C++, Python", team:"사이트 개발", work:"데이터베이스 연동 및 구축·관리", result: { type:"link",  value:"https://debate-dqy7.onrender.com/" }},
-  {id:"30813", name:"박지호", career:"포크레인 조종사", lang:"", team:"게임 개발", work:"", result: null},
+  {id:"30813", name:"박지호", career:"포크레인 조종사", lang:"", team:"게임 개발", work:"", result: { type:"link",  value:"https://qkrwlgh.vercel.app/" }},
   {id:"30915", name:"양시우", career:"기계공학", lang:"C++", team:"사이트 개발", work:"제출예정", result: null},
   {id:"31009", name:"김태우", career:"컴퓨터공학과 또는 AI소프트웨어 공학과", lang:"C++", team:"게임 개발", work:"짝맞추기 게임 제작 및 배포)", result: { type:"link",  value:"https://rlaxodn.vercel.app/" }},
   {id:"31118", name:"석동규", career:"미술 계열 게임 학과·학부", lang:"C++", team:"게임 개발", work:"프로그래밍 진행 중", result: { type:"link",  value:"https://tjrehdrb.vercel.app/" }},
