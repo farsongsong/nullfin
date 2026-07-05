@@ -1,11 +1,11 @@
 // ── 결과물(result) 넣는 법 ──────────────────────────────────────────
-// 사이트 링크일 때:  result: { type:"link",  value:"https://qkrwlgh.vercel.app/" }
+// 사이트 링크일 때:  result: { type:"link",  value:"https://rad-parfait-79836c.netlify.app/" }
 // 사진일 때:        result: { type:"image", value:"https://example.com/photo.jpg" }
 //                   (사진은 인터넷에 올라가 있는 이미지 주소를 넣어야 해요.
 //                    내 컴퓨터 사진을 쓰려면 imgbb.com 같은 곳에 올리고 그 주소를 넣으면 돼요)
 // 아직 없으면:       result: null
 const students = [
-  {id:"30135", name:"황준하", career:"신소재 공학과", lang:"C", team:"사이트 개발", work:"제출예정", result: null},
+  {id:"30135", name:"황준하", career:"신소재 공학과", lang:"C", team:"사이트 개발", work:"시우와 함께 제작", result: { type:"link",  value:"https://rad-parfait-79836c.netlify.app/" }},
   {id:"30202", name:"강태영", career:"컴퓨터 공학과", lang:"Python", team:"게임 개발", work:"캐릭터 디자인 및 게임 영웅 공격모션 제작", result: { type:"image", value:"강태영.png" }},
   {id:"30216", name:"박석민", career:"컴퓨터공학", lang:"", team:"게임 개발", work:"html로 슈팅 게임 제작", result: { type:"link",  value:"https://sldpal.vercel.app/" }},
   {id:"30226", name:"이소연", career:"기계공학", lang:"C", team:"사이트 개발", work:"프론트엔드 개발", result: { type:"link",  value:"https://debate-dqy7.onrender.com/" }},
@@ -18,7 +18,7 @@ const students = [
   {id:"30706", name:"김민주", career:"방송미디어학과", lang:"C", team:"사이트 개발", work:"UI/UX 디자인 및 아이디어", result: { type:"link",  value:"https://debate-dqy7.onrender.com/" }},
   {id:"30715", name:"박민우", career:"데이터 분석가", lang:"C++, Python", team:"사이트 개발", work:"데이터베이스 연동 및 구축·관리", result: { type:"link",  value:"https://debate-dqy7.onrender.com/" }},
   {id:"30813", name:"박지호", career:"포크레인 조종사", lang:"", team:"게임 개발", work:"게임 사이트 개발", result: { type:"link",  value:"https://qkrwlgh.vercel.app/" }},
-  {id:"30915", name:"양시우", career:"기계공학", lang:"C++", team:"사이트 개발", work:"제출예정", result: null},
+  {id:"30915", name:"양시우", career:"기계공학", lang:"C++", team:"사이트 개발", work:"준하와 함께 제작", result: { type:"link",  value:"https://rad-parfait-79836c.netlify.app/" }},
   {id:"31009", name:"김태우", career:"컴퓨터공학과 또는 AI소프트웨어 공학과", lang:"C++", team:"게임 개발", work:"짝맞추기 게임 제작 및 배포)", result: { type:"link",  value:"https://rlaxodn.vercel.app/" }},
   {id:"31118", name:"석동규", career:"미술 계열 게임 학과·학부", lang:"C++", team:"게임 개발", work:"프로그래밍 진행 중", result: { type:"link",  value:"https://tjrehdrb.vercel.app/" }},
   {id:"31205", name:"김산", career:"컴퓨터 공학", lang:"C, Python", team:"게임 개발", work:"유니티 게임 개발(Zip파일 다운->압축해제->ARTD.exe 실행\n(알 수 없는 게시자~~ 뜨는 경우) 추가정보->실행)", result: { type:"link",  value:"https://drive.google.com/file/d/1nCMNFzFnWEzuMTH3cu1s1WBh4CmbXZYv/view?usp=drivesdk" }},
